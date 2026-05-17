@@ -1,0 +1,353 @@
+{
+  "season": "2025-26",
+  "generatedAt": "2026-05-16T23:08:53.231Z",
+  "source": "NBA Stats API",
+  "sourceHost": "https://stats.nba.com/stats",
+  "seasonTypes": {
+    "regular-season": {
+      "tables": {
+        "players-base": {
+          "rows": 582
+        },
+        "teams-base": {
+          "rows": 30
+        },
+        "players-advanced": {
+          "rows": 582
+        },
+        "teams-advanced": {
+          "rows": 30
+        },
+        "players-misc": {
+          "rows": 582
+        },
+        "teams-misc": {
+          "rows": 30
+        },
+        "players-four-factors": {
+          "rows": 0
+        },
+        "teams-four-factors": {
+          "rows": 30
+        },
+        "players-scoring": {
+          "rows": 582
+        },
+        "teams-scoring": {
+          "rows": 30
+        },
+        "players-opponent": {
+          "rows": 0
+        },
+        "teams-opponent": {
+          "rows": 30
+        },
+        "players-usage": {
+          "rows": 582
+        },
+        "teams-usage": {
+          "rows": 0,
+          "skipped": true
+        },
+        "players-shot-locations": {
+          "rows": 582
+        },
+        "teams-shot-locations": {
+          "rows": 30
+        },
+        "teams-opponent-shot-locations": {
+          "rows": 30
+        },
+        "player-game-logs-base": {
+          "rows": 26651
+        },
+        "player-game-logs-advanced": {
+          "rows": 26651
+        },
+        "tracking-drives": {
+          "rows": 582,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-pullupshot": {
+          "rows": 582,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-catchshoot": {
+          "rows": 582,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-passing": {
+          "rows": 582,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-rebounding": {
+          "rows": 578,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-speeddistance": {
+          "rows": 582,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-defense": {
+          "rows": 582,
+          "endpoint": "leaguedashptstats"
+        },
+        "player-hustle": {
+          "rows": 581,
+          "endpoint": "leaguehustlestatsplayer"
+        },
+        "play-type-pick-and-roll-ball-handler": {
+          "rows": 347,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-isolation": {
+          "rows": 284,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-spot-up": {
+          "rows": 400,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-transition": {
+          "rows": 409,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-handoff": {
+          "rows": 276,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-cut": {
+          "rows": 339,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-post-up": {
+          "rows": 149,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-off-screen": {
+          "rows": 215,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-putback": {
+          "rows": 301,
+          "endpoint": "synergyplaytypes"
+        }
+      }
+    },
+    "playoffs": {
+      "tables": {
+        "players-base": {
+          "rows": 230
+        },
+        "teams-base": {
+          "rows": 16
+        },
+        "players-advanced": {
+          "rows": 230
+        },
+        "teams-advanced": {
+          "rows": 16
+        },
+        "players-misc": {
+          "rows": 230
+        },
+        "teams-misc": {
+          "rows": 16
+        },
+        "players-four-factors": {
+          "rows": 0
+        },
+        "teams-four-factors": {
+          "rows": 16
+        },
+        "players-scoring": {
+          "rows": 230
+        },
+        "teams-scoring": {
+          "rows": 16
+        },
+        "players-opponent": {
+          "rows": 0
+        },
+        "teams-opponent": {
+          "rows": 16
+        },
+        "players-usage": {
+          "rows": 230
+        },
+        "teams-usage": {
+          "rows": 0,
+          "skipped": true
+        },
+        "players-shot-locations": {
+          "rows": 230
+        },
+        "teams-shot-locations": {
+          "rows": 16
+        },
+        "teams-opponent-shot-locations": {
+          "rows": 16
+        },
+        "player-game-logs-base": {
+          "rows": 1534
+        },
+        "player-game-logs-advanced": {
+          "rows": 1534
+        },
+        "tracking-drives": {
+          "rows": 230,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-pullupshot": {
+          "rows": 230,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-catchshoot": {
+          "rows": 230,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-passing": {
+          "rows": 230,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-rebounding": {
+          "rows": 212,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-speeddistance": {
+          "rows": 230,
+          "endpoint": "leaguedashptstats"
+        },
+        "tracking-defense": {
+          "rows": 230,
+          "endpoint": "leaguedashptstats"
+        },
+        "player-hustle": {
+          "rows": 218,
+          "endpoint": "leaguehustlestatsplayer"
+        },
+        "play-type-pick-and-roll-ball-handler": {
+          "rows": 64,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-isolation": {
+          "rows": 42,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-spot-up": {
+          "rows": 116,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-transition": {
+          "rows": 90,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-handoff": {
+          "rows": 20,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-cut": {
+          "rows": 29,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-post-up": {
+          "rows": 17,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-off-screen": {
+          "rows": 13,
+          "endpoint": "synergyplaytypes"
+        },
+        "play-type-putback": {
+          "rows": 23,
+          "endpoint": "synergyplaytypes"
+        }
+      }
+    }
+  },
+  "files": [
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-base.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-base.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-advanced.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-advanced.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-misc.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-misc.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-four-factors.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-four-factors.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-scoring.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-scoring.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-opponent.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-opponent.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-usage.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/players-shot-locations.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-shot-locations.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/teams-opponent-shot-locations.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/player-game-logs-base.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/player-game-logs-advanced.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/tracking-drives.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/tracking-pullupshot.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/tracking-catchshoot.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/tracking-passing.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/tracking-rebounding.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/tracking-speeddistance.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/tracking-defense.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/player-hustle.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-pick-and-roll-ball-handler.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-isolation.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-spot-up.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-transition.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-handoff.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-cut.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-post-up.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-off-screen.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/regular-season/play-type-putback.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-base.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-base.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-advanced.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-advanced.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-misc.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-misc.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-four-factors.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-four-factors.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-scoring.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-scoring.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-opponent.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-opponent.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-usage.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/players-shot-locations.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-shot-locations.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/teams-opponent-shot-locations.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/player-game-logs-base.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/player-game-logs-advanced.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/tracking-drives.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/tracking-pullupshot.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/tracking-catchshoot.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/tracking-passing.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/tracking-rebounding.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/tracking-speeddistance.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/tracking-defense.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/player-hustle.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-pick-and-roll-ball-handler.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-isolation.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-spot-up.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-transition.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-handoff.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-cut.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-post-up.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-off-screen.json",
+    "/Users/tzvieisen/Documents/NBA PROPS/data/nba/2025-26/playoffs/play-type-putback.json",
+    "NBA Stats commonteamroster endpoint"
+  ],
+  "skipped": [
+    {
+      "seasonType": "Regular Season",
+      "table": "teams-usage",
+      "reason": "Regular Season teams-usage failed: 500 Internal Server Error "
+    },
+    {
+      "seasonType": "Playoffs",
+      "table": "teams-usage",
+      "reason": "Playoffs teams-usage failed: 500 Internal Server Error "
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "season": "2025-26",
+    "seasonType": "Regular Season",
+    "table": "players-four-factors",
+    "endpoint": "leaguedashplayerstats",
+    "measureType": "Four Factors"
+  },
+  "rows": []
+}
